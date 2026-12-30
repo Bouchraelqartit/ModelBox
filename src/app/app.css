@@ -1,0 +1,11 @@
+.page-content {
+  max-width: 1180px;
+  margin: 32px auto;
+  padding: 0 28px;
+}
+
+@media (max-width: 640px) {
+  .page-content {
+    padding: 0 18px;
+  }
+}
