@@ -1,1 +1,17 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --color-almond: #F4DAD4;
+  --color-dull-pink: #DD8C96;
+  --color-rhino: #2E4060;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-almond);
+  color: var(--color-rhino);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}

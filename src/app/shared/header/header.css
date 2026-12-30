@@ -1,0 +1,148 @@
+:host {
+  display: block;
+}
+
+.site-header {
+  background: var(--color-almond);
+  border-bottom: 1px solid var(--color-dull-pink);
+}
+
+.header-inner {
+  max-width: 1180px;
+  min-height: 88px;
+  margin: 0 auto;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--color-rhino);
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--color-rhino);
+  color: var(--color-almond);
+}
+
+.brand-mark svg {
+  width: 25px;
+  height: 25px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  color: var(--color-rhino);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background-color 150ms ease;
+}
+
+.nav a:hover,
+.nav a.active {
+  background: rgba(221, 140, 150, 0.25);
+  border-color: var(--color-dull-pink);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-rhino);
+  outline-offset: 4px;
+}
+
+.counter {
+  display: inline-grid;
+  place-items: center;
+  min-width: 19px;
+  height: 19px;
+  border-radius: 5px;
+  background: var(--color-rhino);
+  color: var(--color-almond);
+  font-size: 11px;
+}
+
+@media (max-width: 640px) {
+  .header-inner {
+    min-height: 76px;
+    padding: 0 18px;
+    gap: 12px;
+  }
+
+  .brand {
+    gap: 8px;
+    font-size: 20px;
+  }
+
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+  }
+
+  .nav {
+    gap: 4px;
+  }
+
+  .nav a {
+    gap: 6px;
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+
+  .counter {
+    min-width: 16px;
+    height: 16px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 400px) {
+  .header-inner {
+    padding: 0 14px;
+    gap: 10px;
+  }
+
+  .brand {
+    font-size: 18px;
+  }
+
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+  }
+
+  .nav a {
+    padding: 9px 6px;
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav a {
+    transition: none;
+  }
+}

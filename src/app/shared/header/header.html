@@ -1,0 +1,30 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" routerLink="/models" aria-label="ModelBox, retour au catalogue">
+      <span class="brand-mark">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="m12 3 9 5-9 5-9-5 9-5Zm-9 5v9l9 5 9-5V8M12 13v9M7.5 5.5l9 5" />
+        </svg>
+      </span>
+      <span>ModelBox</span>
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a routerLink="/models" routerLinkActive="active" ariaCurrentWhenActive="page">
+        Catalogue
+      </a>
+      <a routerLink="/compare" routerLinkActive="active" ariaCurrentWhenActive="page">
+        Comparateur
+        <span class="counter" aria-label="0 modèle sélectionné">0</span>
+      </a>
+    </nav>
+  </div>
+</header>
