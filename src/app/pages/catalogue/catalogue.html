@@ -1,1 +1,59 @@
-<p>catalogue works!</p>
+<section class="hero" aria-labelledby="catalogue-title">
+  <div>
+    <p class="eyebrow">Le catalogue des modèles LLM</p>
+    <h1 id="catalogue-title">
+      Le bon modèle.<br />
+      Pour votre <em>prochain projet.</em>
+    </h1>
+    <p class="lead">
+      Explorez les modèles de langage, découvrez leurs caractéristiques et
+      comparez jusqu’à trois modèles côte à côte.
+    </p>
+  </div>
+
+  <dl class="hero-stats">
+    <div>
+      <dt>Modèle présenté</dt>
+      <dd>01</dd>
+    </div>
+    <div>
+      <dt>Fournisseurs</dt>
+      <dd>05</dd>
+    </div>
+  </dl>
+</section>
+
+<section class="filterbar" aria-label="Recherche et filtre">
+  <label class="search-field">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" />
+      <path d="m16 16 4 4" />
+    </svg>
+    <input
+      type="search"
+      placeholder="Rechercher un modèle ou un fournisseur…"
+      aria-label="Rechercher un modèle ou un fournisseur"
+      disabled
+    />
+  </label>
+
+  <select aria-label="Filtrer par fournisseur" disabled>
+    <option value="">Tous les fournisseurs</option>
+    <option value="Anthropic">Anthropic</option>
+    <option value="OpenAI">OpenAI</option>
+    <option value="Google">Google</option>
+    <option value="Mistral AI">Mistral AI</option>
+    <option value="DeepSeek">DeepSeek</option>
+  </select>
+</section>
+
+<section aria-labelledby="models-title">
+  <div class="section-top">
+    <h2 id="models-title">Les modèles <span>1 modèle</span></h2>
+    <p class="catalogue-meta">Texte · Multimodal · Open weights</p>
+  </div>
+
+  <div class="models-grid">
+    <app-model-card />
+  </div>
+</section>

@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-model-card',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './model-card.html',
   styleUrl: './model-card.css',
 })
